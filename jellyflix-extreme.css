@@ -1,0 +1,214 @@
+/* =====================================
+   JELLYFLIX EXTREME – NETFLIX ON STEROIDS
+   ===================================== */
+
+/* ---------- GLOBAL ---------- */
+html, body {
+    background-color: #141414 !important;
+    color: #ffffff !important;
+    font-family: "Netflix Sans", "Arial", sans-serif;
+}
+
+/* Kill borders, radius, outlines */
+* {
+    border-color: transparent !important;
+}
+
+/* ---------- HEADER ---------- */
+.skinHeader {
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.95),
+        rgba(0,0,0,0.6),
+        transparent
+    ) !important;
+    box-shadow: none !important;
+}
+
+/* Hide header junk */
+.headerTabs,
+.headerCastButton {
+    opacity: 0.85;
+}
+
+/* ---------- SIDE DRAWER ---------- */
+.mainDrawer {
+    background-color: #000 !important;
+}
+
+.navMenuOption {
+    color: #b3b3b3 !important;
+    font-size: 1.05em;
+    transition: color 0.2s ease;
+}
+
+.navMenuOption:hover {
+    color: #ffffff !important;
+    background: none !important;
+}
+
+/* ---------- ROW LAYOUT ---------- */
+.sectionTitle {
+    font-size: 1.6em !important;
+    font-weight: 700;
+    margin-left: 12px;
+    color: #ffffff !important;
+}
+
+/* Tighter rows */
+.itemsContainer {
+    padding-left: 10px !important;
+}
+
+/* ---------- POSTERS ---------- */
+.card {
+    width: 190px !important;
+    margin-right: 6px !important;
+    transition: 
+        transform 0.35s cubic-bezier(.2,.8,.2,1),
+        box-shadow 0.35s ease;
+}
+
+/* Netflix hover insanity */
+.card:hover {
+    transform: scale(1.18) translateY(-10px);
+    z-index: 999;
+    box-shadow:
+        0 40px 80px rgba(0,0,0,0.85);
+}
+
+/* Kill card background */
+.cardBox {
+    background: transparent !important;
+}
+
+/* Rounded but tight */
+.cardImageContainer {
+    border-radius: 6px !important;
+    overflow: hidden;
+}
+
+/* Hide text under posters (Netflix style) */
+.cardText,
+.cardText-secondary {
+    display: none !important;
+}
+
+/* ---------- PLAY OVERLAY ---------- */
+.cardOverlayButton {
+    background: rgba(0,0,0,0.65) !important;
+}
+
+.cardOverlayButtonIcon {
+    color: #ffffff !important;
+    font-size: 3.2em !important;
+}
+
+/* ---------- DETAIL PAGE ---------- */
+.detailPagePrimaryContainer {
+    background: linear-gradient(
+        to top,
+        #141414 40%,
+        rgba(20,20,20,0.4),
+        transparent
+    ) !important;
+}
+
+/* Hero backdrop */
+.detailImageContainer {
+    filter: brightness(0.75) contrast(1.1);
+}
+
+/* Metadata */
+.itemName {
+    font-size: 3em !important;
+    font-weight: 800;
+}
+
+.itemGenres,
+.itemOverview {
+    color: #e5e5e5 !important;
+    font-size: 1.05em;
+}
+
+/* ---------- BUTTONS ---------- */
+.button-submit,
+.raised,
+.btnPlay {
+    background-color: #e50914 !important;
+    color: #ffffff !important;
+    font-weight: 700;
+    border-radius: 4px !important;
+    padding: 14px 28px !important;
+}
+
+.button-submit:hover {
+    background-color: #f6121d !important;
+}
+
+/* Secondary buttons */
+.button-flat {
+    color: #ffffff !important;
+}
+
+/* ---------- PROGRESS ---------- */
+.mdl-slider__background-lower {
+    background-color: #e50914 !important;
+}
+
+.mdl-slider__background-upper {
+    background-color: #333 !important;
+}
+
+/* ---------- SCROLLBAR ---------- */
+::-webkit-scrollbar {
+    height: 8px;
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* ---------- REMOVE JELLYFIN VIBES ---------- */
+.paper-icon-button-light,
+.mdl-button {
+    background: transparent !important;
+}
+
+/* Remove focus rings */
+*:focus {
+    outline: none !important;
+}
+
+/* ---------- MOBILE / TV ---------- */
+@media (max-width: 900px) {
+    .card {
+        width: 140px !important;
+    }
+}
+
+/* ---------- 🎥 Bigger hover = Netflix Preview Energy ---------- */
+.card:hover {
+    transform: scale(1.25) translateY(-14px);
+}
+
+/* ---------- AMOLED BLACK MODE ---------- */
+html, body {
+    background-color: #000000 !important;
+}
+
+/* ---------- 🚫 Remove all text UI clutter ---------- */
+.sectionTitle,
+.headerTabs {
+    display: none !important;
+}
