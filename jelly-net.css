@@ -1,0 +1,135 @@
+/* =========================
+   JELLY-NET 
+   NETFLIX-STYLE JELLYFIN THEME
+   ========================= */
+
+/* Global background */
+html, body, .skinHeader, .mainDrawer {
+    background-color: #141414 !important;
+    color: #e5e5e5 !important;
+}
+
+/* Header / Top bar */
+.skinHeader {
+    border-bottom: none !important;
+}
+
+.headerTop {
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.3),
+        transparent
+    ) !important;
+}
+
+/* Remove rounded corners */
+.cardBox,
+.cardContent,
+.cardImageContainer,
+.dialog,
+.paperList {
+    border-radius: 4px !important;
+}
+
+/* Cards (posters) */
+.card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: scale(1.08);
+    z-index: 10;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+}
+
+/* Hide card borders */
+.cardBox {
+    border: none !important;
+    background: transparent !important;
+}
+
+/* Title text */
+.cardText,
+.cardText-secondary {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+/* Section headers */
+.sectionTitle {
+    color: #ffffff !important;
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+/* Buttons */
+.button-submit,
+.raised {
+    background-color: #e50914 !important;
+    color: #ffffff !important;
+    border-radius: 3px !important;
+}
+
+.button-submit:hover {
+    background-color: #f6121d !important;
+}
+
+/* Progress bar */
+.mdl-slider__background-lower {
+    background-color: #e50914 !important;
+}
+
+/* Play button overlay */
+.cardOverlayButtonIcon {
+    background-color: rgba(0,0,0,0.6) !important;
+}
+
+/* Scrollbars (WebKit browsers) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Drawer menu */
+.mainDrawer {
+    background-color: #000000 !important;
+}
+
+.navMenuOption {
+    color: #b3b3b3 !important;
+}
+
+.navMenuOption:hover {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+/* Optional Netflix-Style Tweaks */
+
+/* Hide item subtitles under posters (cleaner look) */
+.cardText-secondary {
+    display: none !important;
+}
+
+/* Larger posters (Netflix row feel) */
+.card {
+    width: 180px !important;
+}
+
+/* Remove background blur on detail pages */
+.detailImageContainer {
+    filter: none !important;
+}
